@@ -1,0 +1,4628 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "3a779efd-906b-4f02-999a-5fc71c3af842")
+	(paper "A3")
+	(lib_symbols
+		(symbol "Device:C"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C"
+				(at 0.635 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0.9652 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Unpolarized capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_0_1"
+				(polyline
+					(pts
+						(xy -2.032 0.762) (xy 2.032 0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -0.762) (xy 2.032 -0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:R"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 2.032 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R"
+				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:R_Potentiometer_Trim"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "RV"
+				(at -4.445 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R_Potentiometer_Trim"
+				(at -2.54 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Trim-potentiometer"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Device" "R"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Type" "POT"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Pins" "1=r0 2=wiper 3=r1"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "resistor variable trimpot trimmer"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Potentiometer*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_Potentiometer_Trim_0_1"
+				(rectangle
+					(start 1.016 2.54)
+					(end -1.016 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.524 0.762) (xy 1.524 -0.762)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 0) (xy 1.524 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_Potentiometer_Trim_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 1.27)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Reference_Voltage_local:LMV431AIMF"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at -2.54 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "LMV431AIMF"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+				(at 0 -4.826 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+				)
+			)
+			(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tl431.pdf"
+				(at 1.778 -9.144 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+				)
+			)
+			(property "Description" "Shunt Regulator, SOT-23"
+				(at 0 -7.112 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode device shunt regulator"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SOT?23*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "LMV431AIMF_0_1"
+				(polyline
+					(pts
+						(xy -1.27 0) (xy 0 0) (xy 1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.762 -0.762) (xy -0.762 0.762) (xy 0.762 0) (xy -0.762 -0.762)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.254 -0.762) (xy 0.762 -0.762) (xy 0.762 0.762) (xy 0.762 0.762)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "LMV431AIMF_1_1"
+				(polyline
+					(pts
+						(xy 0 1.27) (xy 0 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 0 2.54 270)
+					(length 1.27)
+					(name "REF"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 0 180)
+					(length 1.27)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 0 0)
+					(length 1.27)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Transistor_BJT:Q_NPN_BEC"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Q"
+				(at 5.08 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "Q_NPN_BEC"
+				(at 5.08 -1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 5.08 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "NPN transistor, base/emitter/collector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Device" "NPN"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Pins" "1=B 2=E 3=C"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "BJT"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Q_NPN_BEC_0_1"
+				(polyline
+					(pts
+						(xy -2.54 0) (xy 0.635 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.635 1.905) (xy 0.635 -1.905)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 1.27 0)
+					(radius 2.8194)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Q_NPN_BEC_1_1"
+				(polyline
+					(pts
+						(xy 0.635 0.635) (xy 2.54 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.635 -0.635) (xy 2.54 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -1.778) (xy 1.778 -1.27) (xy 2.286 -2.286) (xy 1.27 -1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(pin input line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(name "E"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "C"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Transistor_FET:AO3401A"
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Q"
+				(at 5.08 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "AO3401A"
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+				(at 5.08 -1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+					(justify left)
+				)
+			)
+			(property "Datasheet" "http://www.aosmd.com/pdfs/datasheet/AO3401A.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Description" "-4.0A Id, -30V Vds, P-Channel MOSFET, SOT-23"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "P-Channel MOSFET"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SOT?23*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "AO3401A_0_1"
+				(polyline
+					(pts
+						(xy 0.254 1.905) (xy 0.254 -1.905)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.254 0) (xy -2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 2.286) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 1.778) (xy 3.302 1.778) (xy 3.302 -1.778) (xy 0.762 -1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 0.508) (xy 0.762 -0.508)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 -1.27) (xy 0.762 -2.286)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 1.651 0)
+					(radius 2.794)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.286 0) (xy 1.27 0.381) (xy 1.27 -0.381) (xy 2.286 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 2.54) (xy 2.54 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.54 1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 2.54 -1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 -2.54) (xy 2.54 0) (xy 0.762 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.794 -0.508) (xy 2.921 -0.381) (xy 3.683 -0.381) (xy 3.81 -0.254)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.302 -0.381) (xy 2.921 0.254) (xy 3.683 0.254) (xy 3.302 -0.381)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "AO3401A_1_1"
+				(pin input line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "G"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(name "S"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "D"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Transistor_FET:Q_NMOS_GSD"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Q"
+				(at 5.08 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "Q_NMOS_GSD"
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 5.08 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "N-MOSFET transistor, gate/source/drain"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "transistor NMOS N-MOS N-MOSFET"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Q_NMOS_GSD_0_1"
+				(polyline
+					(pts
+						(xy 0.254 1.905) (xy 0.254 -1.905)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.254 0) (xy -2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 2.286) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 0.508) (xy 0.762 -0.508)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 -1.27) (xy 0.762 -2.286)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 -1.778) (xy 3.302 -1.778) (xy 3.302 1.778) (xy 0.762 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.016 0) (xy 2.032 0.381) (xy 2.032 -0.381) (xy 1.016 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 1.651 0)
+					(radius 2.794)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 2.54) (xy 2.54 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.54 1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 2.54 -1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 -2.54) (xy 2.54 0) (xy 0.762 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.921 0.381) (xy 3.683 0.381)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.302 0.381) (xy 2.921 -0.254) (xy 3.683 -0.254) (xy 3.302 0.381)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Q_NMOS_GSD_1_1"
+				(pin input line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "G"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(name "S"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "D"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:+3.3V"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "+3.3V"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "+3.3V_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+3.3V_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:GNDPWR"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "GNDPWR"
+				(at 0 -3.302 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 -1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 -1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"GNDPWR\" , global ground"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global ground"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GNDPWR_0_1"
+				(polyline
+					(pts
+						(xy -1.016 -1.27) (xy -1.27 -2.032) (xy -1.27 -2.032)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.508 -1.27) (xy -0.762 -2.032) (xy -0.762 -2.032)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -1.27) (xy 0 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -1.27) (xy -0.254 -2.032) (xy -0.254 -2.032)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.508 -1.27) (xy 0.254 -2.032) (xy 0.254 -2.032)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.016 -1.27) (xy -1.016 -1.27) (xy -1.016 -1.27)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.016 -1.27) (xy 0.762 -2.032) (xy 0.762 -2.032) (xy 0.762 -2.032)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GNDPWR_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(text "Вход от источника питания"
+		(exclude_from_sim no)
+		(at 147.828 155.956 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "049e0982-807b-4a77-b84f-42331247786d")
+	)
+	(text "Детектор сети: при PSU_IN выше порога (RV1, 11.0-11.6 В) Q3 запирает U2"
+		(exclude_from_sim no)
+		(at 167.894 90.17 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "1987826c-eb2d-4a40-8ed0-2882fa023396")
+	)
+	(text "Bat_EN\nОткрывает питание от батареи"
+		(exclude_from_sim no)
+		(at 277.876 112.522 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "454aa4a2-a893-418d-91af-ceb025915588")
+	)
+	(text "Детектор PSU: батарея включается при падении ниже 11.0-11.6 В (RV1), гистерезис около 0.2 В"
+		(exclude_from_sim no)
+		(at 167.894 94.996 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "803e768d-21fa-42be-9236-3e1e8f8f54a7")
+	)
+	(text "Индикация\nПитание от батареи"
+		(exclude_from_sim no)
+		(at 258.064 112.522 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "e39b2d4b-3bc7-4add-b62a-33d929b877e2")
+	)
+	(junction
+		(at 213.106 160.02)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "264b61ff-cd1f-42ba-8096-72f2d90ab695")
+	)
+	(junction
+		(at 162.306 160.02)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "434b9bb4-0d67-40df-a9d0-b78eae59412b")
+	)
+	(junction
+		(at 172.212 160.02)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "479a6bfc-30a2-4606-8fcb-1bc56cccd8d2")
+	)
+	(junction
+		(at 213.106 180.086)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5595536a-a4dc-45ca-8fc7-6a646cf23bd4")
+	)
+	(junction
+		(at 210.058 176.022)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "59f7dc17-317d-4380-baae-d83864c75654")
+	)
+	(junction
+		(at 249.682 160.02)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "95b3b673-7aba-4aa3-9a09-67187c50fc95")
+	)
+	(junction
+		(at 241.554 191.008)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b2157b84-60f5-4049-a60e-ea95a1bec57e")
+	)
+	(junction
+		(at 213.106 191.008)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cdbf49c8-61db-4d1e-bf10-cfffc96fd7cc")
+	)
+	(junction
+		(at 278.13 149.86)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d0ddb6be-c959-4595-946b-d36fab8f607f")
+	)
+	(junction
+		(at 235.204 191.008)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d1d3b528-e9ea-498b-88b9-3c187be30a1f")
+	)
+	(junction
+		(at 241.3 160.02)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d62b5335-3e8b-4923-9270-c09b30136aa7")
+	)
+	(junction
+		(at 245.364 136.144)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e2d8acc7-4879-4117-a2a2-e24060028e2a")
+	)
+	(junction
+		(at 249.682 191.008)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e8221454-65c0-4366-8d86-5296ad965e0f")
+	)
+	(junction
+		(at 228.346 160.02)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "eb8ec400-ac00-48b8-8c3b-3c7888b9fa95")
+	)
+	(junction
+		(at 252.984 149.86)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f576a00a-6889-40ae-b9b8-68468adc7074")
+	)
+	(junction
+		(at 180.848 168.148)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f77641d8-94d2-45bf-a47f-3f23cf87a8c5")
+	)
+	(junction
+		(at 213.106 176.022)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fc0d9dfb-9e69-4c96-888a-9790e04b04ab")
+	)
+	(wire
+		(pts
+			(xy 213.106 160.02) (xy 216.916 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "08026ea1-6600-448a-bf40-eae4e2cf8a90")
+	)
+	(wire
+		(pts
+			(xy 204.978 171.958) (xy 204.978 172.212)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0ad99532-f536-4972-9235-c8ff181b7c3d")
+	)
+	(wire
+		(pts
+			(xy 289.052 121.92) (xy 289.052 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0c1aba95-4924-4ebe-b72c-8e1b3f140401")
+	)
+	(wire
+		(pts
+			(xy 249.682 160.02) (xy 241.3 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "169bdcf9-d4da-43d7-80ea-3c0ebae5f68e")
+	)
+	(wire
+		(pts
+			(xy 249.682 172.466) (xy 249.682 191.008)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "234a6669-16ab-4af4-b031-91e9b315cc3e")
+	)
+	(wire
+		(pts
+			(xy 162.306 160.02) (xy 175.768 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "23baa6ec-03d8-430b-a4ea-fbf2b33403e2")
+	)
+	(wire
+		(pts
+			(xy 289.052 149.86) (xy 278.13 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "25404966-6f79-4058-910d-5cf424e08820")
+	)
+	(wire
+		(pts
+			(xy 245.364 124.714) (xy 245.364 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "289629c4-5f14-41a4-a8da-e93a76441bd8")
+	)
+	(wire
+		(pts
+			(xy 152.908 160.02) (xy 162.306 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "405b433d-3749-4b35-95ee-5a77bd4e9911")
+	)
+	(wire
+		(pts
+			(xy 260.35 141.224) (xy 260.35 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "420acfe3-2f94-48a8-9c84-9af92af9d119")
+	)
+	(wire
+		(pts
+			(xy 162.306 176.022) (xy 162.306 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4a0df5d3-080d-403a-baeb-2d393ed8c2a2")
+	)
+	(wire
+		(pts
+			(xy 213.106 188.976) (xy 213.106 191.008)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4c0f0a8f-7f49-4161-8732-8627231ac90b")
+	)
+	(wire
+		(pts
+			(xy 289.052 143.51) (xy 289.052 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4d7f196b-905e-4e86-beda-f5688b403e47")
+	)
+	(wire
+		(pts
+			(xy 241.3 190.754) (xy 241.554 190.754)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4f8a19df-97e8-4a3b-82a0-ac5c1ae0296f")
+	)
+	(wire
+		(pts
+			(xy 183.388 180.086) (xy 213.106 180.086)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5493c573-d565-4c81-b89a-9276a4356304")
+	)
+	(wire
+		(pts
+			(xy 208.788 176.022) (xy 210.058 176.022)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5bed15f9-f725-4dcf-bc91-e0a144280431")
+	)
+	(wire
+		(pts
+			(xy 278.13 121.92) (xy 278.13 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5db72609-42d0-4f15-b121-c76a46278399")
+	)
+	(wire
+		(pts
+			(xy 245.364 149.86) (xy 260.35 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6391faaf-c17e-4dac-9202-831ea3dfe98c")
+	)
+	(wire
+		(pts
+			(xy 210.058 176.022) (xy 213.106 176.022)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6416e242-538a-4d58-b2f0-aea9c7db5a39")
+	)
+	(wire
+		(pts
+			(xy 241.554 191.008) (xy 249.682 191.008)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6924d55f-8f89-49bc-bdfa-7bbad50dcfe2")
+	)
+	(wire
+		(pts
+			(xy 245.364 147.32) (xy 245.364 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "69a1b0da-cdf4-4a12-83d2-14844e031618")
+	)
+	(wire
+		(pts
+			(xy 213.106 170.434) (xy 213.106 181.356)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6bdb8bc1-422e-47b8-9446-639b668753a7")
+	)
+	(wire
+		(pts
+			(xy 228.346 142.24) (xy 228.346 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "749ab08f-8230-456b-8d5e-c9e08f29ec3a")
+	)
+	(wire
+		(pts
+			(xy 180.848 167.64) (xy 180.848 168.148)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "774979a1-acd2-4ec9-a93c-0abf8f0b61d0")
+	)
+	(wire
+		(pts
+			(xy 245.364 132.334) (xy 245.364 136.144)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7b0f209c-6e0b-42a4-8f1e-a14cf64b14b2")
+	)
+	(wire
+		(pts
+			(xy 241.3 190.754) (xy 241.3 172.974)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7fc3e45c-2235-49c9-bafe-f8f66ed27a75")
+	)
+	(wire
+		(pts
+			(xy 228.346 160.02) (xy 224.536 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "80051d71-ee8c-4c07-8115-6781889a587a")
+	)
+	(wire
+		(pts
+			(xy 213.106 160.02) (xy 213.106 162.814)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "84e94590-d309-454f-bce2-b928ef736bf9")
+	)
+	(wire
+		(pts
+			(xy 204.978 171.958) (xy 210.058 171.958)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "87cfa84b-805f-4782-9b83-2f3d0384842b")
+	)
+	(wire
+		(pts
+			(xy 245.364 136.144) (xy 245.364 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9ab31edf-7cf2-440c-b78a-1b6c4839b684")
+	)
+	(wire
+		(pts
+			(xy 260.35 121.92) (xy 260.35 131.064)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9e6f6171-10cd-4db4-8ef1-e55e16df9474")
+	)
+	(wire
+		(pts
+			(xy 249.682 191.008) (xy 278.13 191.008)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9f76e4b2-a31c-45f3-b192-590cf7cf11bf")
+	)
+	(wire
+		(pts
+			(xy 240.03 136.144) (xy 245.364 136.144)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a192e71f-c5e6-4312-a299-cd7935919812")
+	)
+	(wire
+		(pts
+			(xy 245.364 136.144) (xy 252.73 136.144)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a344a6da-4459-48e6-9b28-0a1ddc21c668")
+	)
+	(wire
+		(pts
+			(xy 241.554 190.754) (xy 241.554 191.008)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a5e6d98c-7122-4a1a-ab9f-7c57feaec8fe")
+	)
+	(wire
+		(pts
+			(xy 252.984 150.876) (xy 252.984 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "af70ac84-9209-4dde-a1eb-a301aefba69d")
+	)
+	(wire
+		(pts
+			(xy 185.928 160.02) (xy 213.106 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b3b08eb9-b42d-4115-9414-71278efc0649")
+	)
+	(wire
+		(pts
+			(xy 249.682 160.02) (xy 270.51 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "be86f295-d915-4dcc-bf08-cc79c6745df5")
+	)
+	(wire
+		(pts
+			(xy 235.204 191.008) (xy 235.204 193.802)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c47bedf7-5d66-4164-8886-07070e915986")
+	)
+	(wire
+		(pts
+			(xy 189.738 176.022) (xy 162.306 176.022)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c4cc0853-21c5-41ad-9cb1-668bef385a85")
+	)
+	(wire
+		(pts
+			(xy 249.682 160.02) (xy 249.682 164.846)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c6fb78aa-7fa6-4445-bc46-e7ed10381808")
+	)
+	(wire
+		(pts
+			(xy 172.212 160.02) (xy 172.212 160.528)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c9d24735-2346-4147-80d3-92a7fc8f4e19")
+	)
+	(wire
+		(pts
+			(xy 241.3 160.02) (xy 241.3 165.354)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cc311da1-0470-4cbb-8e2a-1fe33ad84c21")
+	)
+	(wire
+		(pts
+			(xy 180.848 177.546) (xy 180.848 175.768)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cefb2ffb-0db4-420a-ada9-cf483b09d79e")
+	)
+	(wire
+		(pts
+			(xy 197.358 176.022) (xy 201.168 176.022)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d50017d7-4830-4649-957a-c86856d627ae")
+	)
+	(wire
+		(pts
+			(xy 228.346 142.24) (xy 237.744 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d8388860-95cf-4980-942d-1f2500b8def4")
+	)
+	(wire
+		(pts
+			(xy 228.346 160.02) (xy 241.3 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d87af19e-5aaf-4674-88c3-634e74227512")
+	)
+	(wire
+		(pts
+			(xy 278.13 165.1) (xy 278.13 191.008)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dbec8f2f-6b41-4711-819e-d2e07e7f6ea2")
+	)
+	(wire
+		(pts
+			(xy 180.848 191.008) (xy 241.554 191.008)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "de790d2b-8a06-4035-bcaa-26e511235c95")
+	)
+	(wire
+		(pts
+			(xy 180.848 182.626) (xy 180.848 191.008)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dff728a3-900d-4608-88c2-0562378e75c8")
+	)
+	(wire
+		(pts
+			(xy 210.058 171.958) (xy 210.058 176.022)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e3350422-e69a-4573-9818-e39176f8535e")
+	)
+	(wire
+		(pts
+			(xy 172.212 168.148) (xy 180.848 168.148)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f90fd83a-64d5-4af1-b262-52a2dfe4cfeb")
+	)
+	(label "BAT_SINK"
+		(at 260.35 128.524 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "07c15585-02ef-4cbb-b28c-1c071ee7007f")
+	)
+	(label "PSU_DET"
+		(at 247.904 160.02 180)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right bottom)
+		)
+		(uuid "7ca7e811-66b6-45ef-b1d6-2e7041ac5bd3")
+	)
+	(label "DET_REF"
+		(at 213.106 171.958 0)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left bottom)
+		)
+		(uuid "a3b44f61-8b81-416d-aad2-3e8365d50752")
+	)
+	(label "DET_G"
+		(at 180.848 167.894 0)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left bottom)
+		)
+		(uuid "a5b0853f-f2ac-41bf-8fa6-16caf48aa884")
+	)
+	(label "PSU_DET"
+		(at 237.744 142.24 180)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right bottom)
+		)
+		(uuid "bce280f4-3f5a-4065-9358-7e57cd576a02")
+	)
+	(label "DET_DRV"
+		(at 192.024 160.02 0)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left bottom)
+		)
+		(uuid "f2c6cf3e-5094-41c1-8ce2-a9a3a21d1831")
+	)
+	(global_label "ON_BATTERY"
+		(shape output)
+		(at 240.03 136.144 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "84dd0c00-479d-40fb-a271-9831e2156f33")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 240.03 136.144 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(hierarchical_label "VOR"
+		(shape input)
+		(at 289.052 121.92 90)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "00f30406-6c19-414b-8944-25accc7aada7")
+	)
+	(hierarchical_label "PSU_IN"
+		(shape input)
+		(at 152.908 160.02 180)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right bottom)
+		)
+		(uuid "4954aa3e-e68f-423d-8763-3f076be422d9")
+	)
+	(hierarchical_label "BAT_EN"
+		(shape output)
+		(at 278.13 121.92 90)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left bottom)
+		)
+		(uuid "700cf20f-b484-4f79-8d4d-5cf7988e5821")
+	)
+	(hierarchical_label "BAT_SINK"
+		(shape input)
+		(at 260.35 121.92 90)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "82708d46-d580-4d9b-828c-2e38f1b86780")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 193.548 176.022 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0363d864-dda1-43bb-99ba-ebe5540e0e30")
+		(property "Reference" "R20"
+			(at 191.516 173.228 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "160k"
+			(at 191.008 178.562 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 193.548 176.022 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 193.548 176.022 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "1%"
+			(at 196.596 178.562 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Source" "AliExpress"
+			(at 193.548 176.022 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "accfa399-e1f0-4e2b-b9d8-86ebb6387269")
+		)
+		(pin "2"
+			(uuid "3c9fd68d-eadf-4ac6-8f6d-c76739212e4c")
+		)
+		(instances
+			(project "Backup UPS 12v Module"
+				(path "/7ca50d0f-f559-49b7-8c40-8a0dd824c105/a169c06f-07ff-483c-aaa0-5ae0c6f34939"
+					(reference "R20")
+					(unit 1)
+				)
+			)
+			(project "Backup UPS 12v Compact"
+				(path "/cf3606da-31e8-44d1-8070-09412d93374c/b39f5c56-15ec-4db7-a88c-5d9bcc582560"
+					(reference "R20")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 249.682 168.656 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0b9b9379-fd16-42cc-9cf1-0536046c8896")
+		(property "Reference" "C17"
+			(at 252.682 166.156 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1nF"
+			(at 252.682 171.156 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 249.682 168.656 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 249.682 168.656 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "50V"
+			(at 252.682 173.696 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Source" "склад"
+			(at 249.682 168.656 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "30cf35d7-bf9d-43d7-ac95-7e1173082db8")
+		)
+		(pin "2"
+			(uuid "8ce6bd1d-1f15-479b-b57a-0fae91708bed")
+		)
+		(instances
+			(project "Backup UPS 12v Module"
+				(path "/7ca50d0f-f559-49b7-8c40-8a0dd824c105/a169c06f-07ff-483c-aaa0-5ae0c6f34939"
+					(reference "C3")
+					(unit 1)
+				)
+			)
+			(project "Backup UPS 12v Compact"
+				(path "/cf3606da-31e8-44d1-8070-09412d93374c/b39f5c56-15ec-4db7-a88c-5d9bcc582560"
+					(reference "C17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Potentiometer_Trim")
+		(at 204.978 176.022 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "246e2ee2-e002-415e-8f55-52bd808b5be3")
+		(property "Reference" "RV1"
+			(at 206.756 170.688 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 206.756 178.308 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Potentiometer_THT:Potentiometer_Bourns_3296W_Vertical"
+			(at 204.978 176.022 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 204.978 176.022 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 210.018 173.022 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Source" "склад"
+			(at 204.978 176.022 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "3296W-103"
+			(at 204.978 176.022 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0c52db6c-c361-459a-82a1-10b9d56307eb")
+		)
+		(pin "2"
+			(uuid "e0d80e6e-80b1-4f71-ae94-37bbbe425b0a")
+		)
+		(pin "3"
+			(uuid "5b926efe-17f1-4f2c-b6e8-68a74d581f84")
+		)
+		(instances
+			(project "Backup UPS 12v Module"
+				(path "/7ca50d0f-f559-49b7-8c40-8a0dd824c105/a169c06f-07ff-483c-aaa0-5ae0c6f34939"
+					(reference "RV1")
+					(unit 1)
+				)
+			)
+			(project "Backup UPS 12v Compact"
+				(path "/cf3606da-31e8-44d1-8070-09412d93374c/b39f5c56-15ec-4db7-a88c-5d9bcc582560"
+					(reference "RV1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDPWR")
+		(at 252.984 150.876 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "29be7010-9a1f-4af5-9989-6f8acfd1f2a3")
+		(property "Reference" "#PWR037"
+			(at 255.984 148.376 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "GNDPWR"
+			(at 248.92 154.686 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 252.984 150.876 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 252.984 150.876 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 252.984 150.876 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "56e7f0c2-481c-4973-bc21-7655dc287c8a")
+		)
+		(instances
+			(project "Backup UPS 12v Module"
+				(path "/7ca50d0f-f559-49b7-8c40-8a0dd824c105/a169c06f-07ff-483c-aaa0-5ae0c6f34939"
+					(reference "#PWR037")
+					(unit 1)
+				)
+			)
+			(project "Backup UPS 12v Compact"
+				(path "/cf3606da-31e8-44d1-8070-09412d93374c/b39f5c56-15ec-4db7-a88c-5d9bcc582560"
+					(reference "#PWR037")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 241.3 169.164 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "337635f4-b257-4ff6-944d-7d9dec7db4ef")
+		(property "Reference" "R24"
+			(at 243.586 166.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "20k"
+			(at 243.586 171.704 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 241.3 169.164 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 241.3 169.164 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 244.3 174.204 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Source" "склад"
+			(at 241.3 169.164 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1d8954bf-bd3e-4d24-bbe5-98e7d93df94c")
+		)
+		(pin "2"
+			(uuid "d24b6584-a092-43fd-a4ec-483240288def")
+		)
+		(instances
+			(project "Backup UPS 12v Module"
+				(path "/7ca50d0f-f559-49b7-8c40-8a0dd824c105/a169c06f-07ff-483c-aaa0-5ae0c6f34939"
+					(reference "R2")
+					(unit 1)
+				)
+			)
+			(project "Backup UPS 12v Compact"
+				(path "/cf3606da-31e8-44d1-8070-09412d93374c/b39f5c56-15ec-4db7-a88c-5d9bcc582560"
+					(reference "R24")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Transistor_FET:Q_NMOS_GSD")
+		(at 257.81 136.144 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4ae3429f-8fa0-4cfa-a68a-9e32cf38c7a6")
+		(property "Reference" "Q10"
+			(at 261.112 132.334 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "2N7002"
+			(at 260.858 140.208 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 257.81 136.144 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 257.81 136.144 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 260.81 141.184 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Source" "склад"
+			(at 257.81 136.144 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "2N7002LT1G"
+			(at 257.81 136.144 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b01ec522-5bb0-4c36-a9d9-3d696faaa6fc")
+		)
+		(pin "2"
+			(uuid "e0156bd5-1530-400c-966d-5103b36e9369")
+		)
+		(pin "3"
+			(uuid "5e7f46a8-9303-4912-ba1e-38e0b2ecd81a")
+		)
+		(instances
+			(project "Backup UPS 12v Module"
+				(path "/7ca50d0f-f559-49b7-8c40-8a0dd824c105/a169c06f-07ff-483c-aaa0-5ae0c6f34939"
+					(reference "Q11")
+					(unit 1)
+				)
+			)
+			(project "Backup UPS 12v Compact"
+				(path "/cf3606da-31e8-44d1-8070-09412d93374c/b39f5c56-15ec-4db7-a88c-5d9bcc582560"
+					(reference "Q10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Reference_Voltage_local:LMV431AIMF")
+		(at 180.848 180.086 270)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4ae56998-8e9a-4452-b947-dd21dff07981")
+		(property "Reference" "U8"
+			(at 182.88 181.864 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "LMV431AIMF"
+			(at 182.626 184.15 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 180.848 180.086 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 180.848 180.086 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 175.808 177.086 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Source" "склад"
+			(at 180.848 180.086 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "LMV431AIMF"
+			(at 180.848 180.086 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e664318a-2858-4ecb-ae31-dca386051e13")
+		)
+		(pin "2"
+			(uuid "de330fdb-9f51-406b-9413-5079440cc4e1")
+		)
+		(pin "3"
+			(uuid "1658e7f0-39cb-488b-9beb-cb017e2eab7c")
+		)
+		(instances
+			(project "Backup UPS 12v Module"
+				(path "/7ca50d0f-f559-49b7-8c40-8a0dd824c105/a169c06f-07ff-483c-aaa0-5ae0c6f34939"
+					(reference "U7")
+					(unit 1)
+				)
+			)
+			(project "Backup UPS 12v Compact"
+				(path "/cf3606da-31e8-44d1-8070-09412d93374c/b39f5c56-15ec-4db7-a88c-5d9bcc582560"
+					(reference "U8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 245.364 128.524 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4d1389d1-bbb1-4703-80b1-cc6c9ce21615")
+		(property "Reference" "R25"
+			(at 248.364 126.024 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100k"
+			(at 248.412 128.524 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 245.364 128.524 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 245.364 128.524 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 248.364 133.564 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Source" "склад"
+			(at 245.364 128.524 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "704e4aa2-e501-4123-b585-ec7795ad73c6")
+		)
+		(pin "2"
+			(uuid "a82308fa-56cb-403e-bf60-abd96857b2fb")
+		)
+		(instances
+			(project "Backup UPS 12v Module"
+				(path "/7ca50d0f-f559-49b7-8c40-8a0dd824c105/a169c06f-07ff-483c-aaa0-5ae0c6f34939"
+					(reference "R17")
+					(unit 1)
+				)
+			)
+			(project "Backup UPS 12v Compact"
+				(path "/cf3606da-31e8-44d1-8070-09412d93374c/b39f5c56-15ec-4db7-a88c-5d9bcc582560"
+					(reference "R25")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 220.726 160.02 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5037f984-6aaa-44b2-94d1-c897f380699c")
+		(property "Reference" "R23"
+			(at 221.234 157.226 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100k"
+			(at 223.266 162.306 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 220.726 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 220.726 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 225.766 157.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Source" "склад"
+			(at 220.726 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9782a7d9-da3d-4cae-a567-7a9f83f51fce")
+		)
+		(pin "2"
+			(uuid "e1d89ac4-1809-43ad-b819-c07ed8c52770")
+		)
+		(instances
+			(project "Backup UPS 12v Module"
+				(path "/7ca50d0f-f559-49b7-8c40-8a0dd824c105/a169c06f-07ff-483c-aaa0-5ae0c6f34939"
+					(reference "R1")
+					(unit 1)
+				)
+			)
+			(project "Backup UPS 12v Compact"
+				(path "/cf3606da-31e8-44d1-8070-09412d93374c/b39f5c56-15ec-4db7-a88c-5d9bcc582560"
+					(reference "R23")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 172.212 164.338 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5a20ca4a-3d42-4753-93f7-665f8e80dbf2")
+		(property "Reference" "R18"
+			(at 170.688 163.068 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "20k"
+			(at 170.434 165.354 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 172.212 164.338 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 172.212 164.338 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 169.212 169.378 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Source" "склад"
+			(at 172.212 164.338 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "descr" ""
+			(at 172.212 164.338 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f5977826-765e-495c-8466-e4ae43897021")
+		)
+		(pin "2"
+			(uuid "1f3a7adc-d101-4093-b9bc-737c9966b4ff")
+		)
+		(instances
+			(project "Backup UPS 12v Module"
+				(path "/7ca50d0f-f559-49b7-8c40-8a0dd824c105/a169c06f-07ff-483c-aaa0-5ae0c6f34939"
+					(reference "R23")
+					(unit 1)
+				)
+			)
+			(project "Backup UPS 12v Compact"
+				(path "/cf3606da-31e8-44d1-8070-09412d93374c/b39f5c56-15ec-4db7-a88c-5d9bcc582560"
+					(reference "R18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDPWR")
+		(at 235.204 193.802 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6217d22e-d839-43c9-9679-7c50c0b7ffec")
+		(property "Reference" "#PWR041"
+			(at 238.204 191.302 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "GNDPWR"
+			(at 238.204 196.302 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 235.204 193.802 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 235.204 193.802 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 235.204 193.802 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b00fd19a-fc6a-4e3e-b537-6bc17d50273d")
+		)
+		(instances
+			(project "Backup UPS 12v Module"
+				(path "/7ca50d0f-f559-49b7-8c40-8a0dd824c105/a169c06f-07ff-483c-aaa0-5ae0c6f34939"
+					(reference "#PWR041")
+					(unit 1)
+				)
+			)
+			(project "Backup UPS 12v Compact"
+				(path "/cf3606da-31e8-44d1-8070-09412d93374c/b39f5c56-15ec-4db7-a88c-5d9bcc582560"
+					(reference "#PWR041")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 213.106 166.624 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6ca44054-59ee-4cb9-a052-77ec8d388ab8")
+		(property "Reference" "R21"
+			(at 210.82 168.402 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10M"
+			(at 215.392 168.402 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 213.106 166.624 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 213.106 166.624 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 216.106 171.664 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Source" "AliExpress"
+			(at 213.106 166.624 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "descr" ""
+			(at 213.106 166.624 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a0613b38-fd5c-4dd1-989f-604be422668f")
+		)
+		(pin "2"
+			(uuid "df48d141-e143-4075-ab30-09fc77bfb6ec")
+		)
+		(instances
+			(project "Backup UPS 12v Module"
+				(path "/7ca50d0f-f559-49b7-8c40-8a0dd824c105/a169c06f-07ff-483c-aaa0-5ae0c6f34939"
+					(reference "R22")
+					(unit 1)
+				)
+			)
+			(project "Backup UPS 12v Compact"
+				(path "/cf3606da-31e8-44d1-8070-09412d93374c/b39f5c56-15ec-4db7-a88c-5d9bcc582560"
+					(reference "R21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 180.848 171.958 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "703ccc65-2058-4c6f-b3c5-708e09f14ce5")
+		(property "Reference" "R19"
+			(at 183.134 173.99 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "20k"
+			(at 178.562 173.736 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 180.848 171.958 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 180.848 171.958 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 177.848 176.998 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Source" "склад"
+			(at 180.848 171.958 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "aaa6cd72-a8df-4fab-bf59-fd840d3f3ba3")
+		)
+		(pin "2"
+			(uuid "b711e428-ace5-49fe-95c2-aff3eef492ca")
+		)
+		(instances
+			(project "Backup UPS 12v Module"
+				(path "/7ca50d0f-f559-49b7-8c40-8a0dd824c105/a169c06f-07ff-483c-aaa0-5ae0c6f34939"
+					(reference "R24")
+					(unit 1)
+				)
+			)
+			(project "Backup UPS 12v Compact"
+				(path "/cf3606da-31e8-44d1-8070-09412d93374c/b39f5c56-15ec-4db7-a88c-5d9bcc582560"
+					(reference "R19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Transistor_BJT:Q_NPN_BEC")
+		(at 242.824 142.24 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8096c628-83d6-42e2-a6f6-6734b715ee4b")
+		(property "Reference" "Q9"
+			(at 247.396 139.446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BC846B"
+			(at 247.65 144.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 242.824 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 242.824 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 245.824 147.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Source" "склад"
+			(at 242.824 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "BC846B"
+			(at 242.824 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "95faaa2c-fd23-4e75-85fa-4c07d28146a7")
+		)
+		(pin "2"
+			(uuid "3bf30cea-e703-4487-b895-b447c02882ad")
+		)
+		(pin "3"
+			(uuid "bdca4d0f-ec2d-448c-8441-f9b94bc3a7f2")
+		)
+		(instances
+			(project "Backup UPS 12v Module"
+				(path "/7ca50d0f-f559-49b7-8c40-8a0dd824c105/a169c06f-07ff-483c-aaa0-5ae0c6f34939"
+					(reference "Q7")
+					(unit 1)
+				)
+			)
+			(project "Backup UPS 12v Compact"
+				(path "/cf3606da-31e8-44d1-8070-09412d93374c/b39f5c56-15ec-4db7-a88c-5d9bcc582560"
+					(reference "Q9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 245.364 121.92 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "91579a88-7398-4296-8b49-83ae8f6a0f7d")
+		(property "Reference" "#PWR015"
+			(at 245.364 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "3v3"
+			(at 245.364 117.348 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 245.364 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 245.364 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 245.364 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "descr" ""
+			(at 245.364 121.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9c920dfe-c3da-437e-ba7c-fd15d5459747")
+		)
+		(instances
+			(project "Backup UPS 12v Module"
+				(path "/7ca50d0f-f559-49b7-8c40-8a0dd824c105/a169c06f-07ff-483c-aaa0-5ae0c6f34939"
+					(reference "#PWR015")
+					(unit 1)
+				)
+			)
+			(project "Backup UPS 12v Compact"
+				(path "/cf3606da-31e8-44d1-8070-09412d93374c/b39f5c56-15ec-4db7-a88c-5d9bcc582560"
+					(reference "#PWR015")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 213.106 185.166 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d9d82ce1-9ddf-4d45-9d7d-33dea040bea8")
+		(property "Reference" "R22"
+			(at 214.884 183.896 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "20k"
+			(at 214.884 185.928 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 213.106 185.166 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 213.106 185.166 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "1%"
+			(at 215.138 187.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Source" "AliExpress"
+			(at 213.106 185.166 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "715c2916-40b2-48fd-b385-22dfcd2ce359")
+		)
+		(pin "2"
+			(uuid "47e842e5-6da2-4efc-8fcd-5318abf67f85")
+		)
+		(instances
+			(project "Backup UPS 12v Module"
+				(path "/7ca50d0f-f559-49b7-8c40-8a0dd824c105/a169c06f-07ff-483c-aaa0-5ae0c6f34939"
+					(reference "R21")
+					(unit 1)
+				)
+			)
+			(project "Backup UPS 12v Compact"
+				(path "/cf3606da-31e8-44d1-8070-09412d93374c/b39f5c56-15ec-4db7-a88c-5d9bcc582560"
+					(reference "R22")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 289.052 139.7 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "dbf7f3e5-7d9a-4a3a-b797-e1d858d9bd78")
+		(property "Reference" "R26"
+			(at 286.512 140.716 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "470k"
+			(at 291.846 141.986 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 289.052 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 289.052 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 292.052 144.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Source" "склад"
+			(at 289.052 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6ede5e78-dc7e-45c7-8a95-3c6de3652f81")
+		)
+		(pin "2"
+			(uuid "d43b91d1-8c91-456f-a6ec-7461c3be32be")
+		)
+		(instances
+			(project "Backup UPS 12v Module"
+				(path "/7ca50d0f-f559-49b7-8c40-8a0dd824c105/a169c06f-07ff-483c-aaa0-5ae0c6f34939"
+					(reference "R3")
+					(unit 1)
+				)
+			)
+			(project "Backup UPS 12v Compact"
+				(path "/cf3606da-31e8-44d1-8070-09412d93374c/b39f5c56-15ec-4db7-a88c-5d9bcc582560"
+					(reference "R26")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Transistor_BJT:Q_NPN_BEC")
+		(at 275.59 160.02 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e309992b-1101-49d8-a2fd-4c7b00921499")
+		(property "Reference" "Q11"
+			(at 278.638 156.718 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BC846B"
+			(at 278.638 163.322 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 275.59 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 275.59 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 278.59 165.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Source" "склад"
+			(at 275.59 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "BC846B"
+			(at 275.59 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "27255fa7-862c-469b-9033-cf6ea527b332")
+		)
+		(pin "2"
+			(uuid "ab9c8a9a-b0b1-4808-a4ce-d2e21e86b9b7")
+		)
+		(pin "3"
+			(uuid "233705ad-a463-402e-a0d4-13a57699ae88")
+		)
+		(instances
+			(project "Backup UPS 12v Module"
+				(path "/7ca50d0f-f559-49b7-8c40-8a0dd824c105/a169c06f-07ff-483c-aaa0-5ae0c6f34939"
+					(reference "Q3")
+					(unit 1)
+				)
+			)
+			(project "Backup UPS 12v Compact"
+				(path "/cf3606da-31e8-44d1-8070-09412d93374c/b39f5c56-15ec-4db7-a88c-5d9bcc582560"
+					(reference "Q11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Transistor_FET:AO3401A")
+		(at 180.848 162.56 270)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fb361baf-9841-4b94-a66d-645b897dfa3a")
+		(property "Reference" "Q8"
+			(at 179.832 153.924 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "AO3401A"
+			(at 179.578 156.718 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 180.848 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 180.848 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 175.808 159.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Source" "склад"
+			(at 180.848 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "AO3401A"
+			(at 180.848 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5637d06e-640d-4609-9c04-8d139c621f6e")
+		)
+		(pin "2"
+			(uuid "4244d5b5-3e62-466b-813c-4825d55af792")
+		)
+		(pin "3"
+			(uuid "a8d1b34f-95ca-4a7c-ac1e-962b16ae4cb9")
+		)
+		(instances
+			(project "Backup UPS 12v Module"
+				(path "/7ca50d0f-f559-49b7-8c40-8a0dd824c105/a169c06f-07ff-483c-aaa0-5ae0c6f34939"
+					(reference "Q10")
+					(unit 1)
+				)
+			)
+			(project "Backup UPS 12v Compact"
+				(path "/cf3606da-31e8-44d1-8070-09412d93374c/b39f5c56-15ec-4db7-a88c-5d9bcc582560"
+					(reference "Q8")
+					(unit 1)
+				)
+			)
+		)
+	)
+)
